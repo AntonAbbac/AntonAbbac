@@ -32,11 +32,11 @@ Lazy in the useful way: I'd rather write a template, a script or a flake than do
 | ------- | ---------- | ---------- |
 | [**Frostwriter**](https://github.com/AntonAbbac/Frostwriter) | An Obsidian vault for long-form writing, journaling, atomic notes and plans. Templates and QuickAdd keep it friction-free. | Obsidian, Markdown |
 | [**unsent-letters**](https://github.com/AntonAbbac/unsent-letters) | An Obsidian theme for long writing sessions. Four color presets, focus mode, typewriter scrolling and an interface you can change from Style Settings. | CSS |
-| [**Frost**](https://github.com/AntonAbbac/Frost) | My NixOS flake: a Hyprland desktop with home-manager, one config for a desktop and a laptop. | Nix |
+| [**Nixos**](https://github.com/AntonAbbac/Nixos) | My NixOS flake: a niri desktop with home-manager, one config for a desktop and a laptop. | Nix |
 
 [![Frostwriter stars](https://img.shields.io/github/stars/AntonAbbac/Frostwriter?style=flat-square&label=Frostwriter&color=5B7C99)](https://github.com/AntonAbbac/Frostwriter/stargazers)
 [![unsent-letters release](https://img.shields.io/github/v/release/AntonAbbac/unsent-letters?style=flat-square&label=unsent-letters&color=5B7C99)](https://github.com/AntonAbbac/unsent-letters/releases)
-[![Frost last commit](https://img.shields.io/github/last-commit/AntonAbbac/Frost?style=flat-square&label=Frost&color=5B7C99)](https://github.com/AntonAbbac/Frost/commits)
+[![Nixos last commit](https://img.shields.io/github/last-commit/AntonAbbac/Nixos?style=flat-square&label=Nixos&color=5B7C99)](https://github.com/AntonAbbac/Nixos/commits)
 
 ## Stack
 
@@ -53,6 +53,6 @@ Lazy in the useful way: I'd rather write a template, a script or a flake than do
 ## Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=AntonAbbac&hide_border=false&include_all_commits=true&count_private=true&bg_color=0d1b2a&title_color=66d9d7&text_color=d9dcda&icon_color=97e0df&border_color=26394f" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AntonAbbac&layout=compact&hide_border=false&include_all_commits=true&count_private=true&bg_color=0d1b2a&title_color=66d9d7&text_color=d9dcda&border_color=26394f" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=AntonAbbac&hide_border=false&include_all_commits=true&bg_color=0d1b2a&title_color=66d9d7&text_color=d9dcda&icon_color=97e0df&border_color=26394f" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AntonAbbac&layout=compact&hide_border=false&include_all_commits=true&bg_color=0d1b2a&title_color=66d9d7&text_color=d9dcda&border_color=26394f" />
 </p>
